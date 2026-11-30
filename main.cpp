@@ -4,7 +4,7 @@ int main()
 {
     const int LEN = 256;
     char str[LEN];
-    int count = 0;
+    int count = 0;//test
 
     printf("Enter string: ");
     gets_s(str, LEN);
